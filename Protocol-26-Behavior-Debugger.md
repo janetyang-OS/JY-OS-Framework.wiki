@@ -6,6 +6,7 @@
 ## 🗺 The Troubleshooting UI
 This cheat sheet translates common "Parental Complaints" into "Engineering Actions."
 ![behavior-debugger-cheat-sheet](https://github.com/user-attachments/assets/902079a3-7d9b-4691-88be-faa99ee9dd6a)
+
 *(Fig 1. From "Complaint" to "Tuning Knob" in 5 steps.)*
 
 ---
