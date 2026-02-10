@@ -55,4 +55,4 @@ This is not a natural evolution; it is a deliberate choice to climb.
 > **"The watershed moment is not which model you use, but whether you stand above the Civilization Fault Line."**
 
 *Logged by Janet Yang*
-*Civilization Risk Assessment - 2026*![alt](url)
+*Civilization Risk Assessment - 2026*
