@@ -10,6 +10,7 @@
 * [Protocol 33: Civilization Fault Line](Protocol-33-Civilization-Fault-Line)
 * [Protocol 31: The Purple Dye](Protocol-31-Purple-Dye)
 * [Protocol 23: The Core Kernel](Protocol-23-Core-Kernel)
+* [Protocol 42: The 4D Strategy Model](Protocol-42-4D-Strategy)
 
 ### 2. The Engine (How) ⚙️
 * [Protocol 39: Logic Filters](Protocol-39-Logic-Filters)
