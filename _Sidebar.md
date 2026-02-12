@@ -12,7 +12,7 @@
 * [Protocol 37: Learning Engine](Protocol-37-Learning-Engine)
 * [Protocol 30: Iteration Spiral](Protocol-30-Iteration-Spiral)
 * [Protocol 29: Stoic Filter](Protocol-29-Stoic-Filter)
-* [Protocol 39: Logic Filters (Induction/Abduction)](Protocol-39-Logic-Filters)
+* [Protocol 39: Logic Filters](Protocol-39-Logic-Filters)
 
 ### 3. The Interface (What)
 * [Protocol 36: AI Staff Orchestration](Protocol-36-AI-Staff)
