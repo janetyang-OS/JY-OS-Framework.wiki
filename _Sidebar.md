@@ -7,6 +7,7 @@
 * [Protocol 33: Civilization Fault Line](Protocol-33-Civilization-Fault-Line)
 * [Protocol 31: The Purple Dye](Protocol-31-Purple-Dye)
 * [Protocol 23: The Core Kernel](Protocol-23-Core-Kernel)
+* [Protocol 41: The Human Core](Protocol-41-Human-Core)
 
 ### 2. The Engine (How)
 * [Protocol 37: Learning Engine](Protocol-37-Learning-Engine)
