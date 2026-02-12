@@ -19,6 +19,7 @@
 * [Protocol 35: Environment Protocol](Protocol-35-Environment)
 * [Protocol 26: Behavior Debugger](Protocol-26-Behavior-Debugger)
 * [Protocol 24: CI/CD for Habits](Protocol-24-CI-CD)
+* [Protocol 40: CAP Reading Strategy](Protocol-40-CAP-Reading-Strategy)
 
 ### 4. Maintenance (Sustain)
 * [Protocol 34: Energy Focus](Protocol-34-Energy-Focus)
